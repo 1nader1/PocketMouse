@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a problem while using Pocket Mouse.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve Pocket Mouse. Do not include passwords, pairing secrets, private keys, personal file paths, or unredacted logs."
+  - type: input
+    id: app_version
+    attributes:
+      label: Pocket Mouse version
+      placeholder: "0.5.1"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: android_version
+    attributes:
+      label: Android version
+      placeholder: "Android 14"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open... 2. Tap... 3. Observe..."
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Add screenshots only after removing personal information.
+    validations:
+      required: false

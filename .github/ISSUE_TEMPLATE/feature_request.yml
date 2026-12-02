@@ -1,0 +1,25 @@
+name: Feature suggestion
+description: Suggest an improvement to Pocket Mouse.
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to improve?
+      description: Describe the problem or need behind your suggestion.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Your suggested solution
+      description: Explain how you imagine the feature should work.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+    validations:
+      required: false
