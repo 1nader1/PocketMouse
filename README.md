@@ -2,6 +2,12 @@
 
 **Turn your Android phone into a wireless mouse and keyboard for your Windows PC.**
 
+![Pocket Mouse Logo](Pocket_Mouse_Icon.gif)
+
+## Preview
+
+![Pocket Mouse Preview](preview.png)
+
 Pocket Mouse lets you control your Windows computer from your Android phone over your local Wi-Fi network. This GitHub repository is the public home for product information, user instructions, release downloads, and feedback. **It is not an open-source development repository. Application source code is not published here.**
 
 <p align="center"><strong>Android app + Windows companion · Local Wi-Fi · Secure device pairing</strong></p>
