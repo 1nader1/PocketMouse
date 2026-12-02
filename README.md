@@ -2,15 +2,15 @@
 
 **Turn your Android phone into a wireless mouse and keyboard for your Windows PC.**
 
-![Pocket Mouse Logo](Pocket_Mouse_Icon.gif)
-
-## Preview
-
-![Pocket Mouse Preview](preview.png)
-
 Pocket Mouse lets you control your Windows computer from your Android phone over your local Wi-Fi network. This GitHub repository is the public home for product information, user instructions, release downloads, and feedback. **It is not an open-source development repository. Application source code is not published here.**
 
 <p align="center"><strong>Android app + Windows companion · Local Wi-Fi · Secure device pairing</strong></p>
+
+<div align="center">
+  <img src="Pocket_Mouse_Icon.gif" width="350" alt="Pocket Mouse Logo"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="preview.png" width="420" alt="Pocket Mouse Preview"/>
+</div>
 
 ## What you can do
 
@@ -24,9 +24,44 @@ Pocket Mouse lets you control your Windows computer from your Android phone over
 
 ## Download
 
-**Official downloads will be published in [GitHub Releases](../../releases).** Each release will list the supported version and provide the Android and Windows installation files separately.
 
-> If the Releases page does not yet contain downloadable assets, the installers have not yet been published. Do not use development or debug build files as public releases.
+
+<div align="center">
+
+  <table>
+    <tr>
+      <td width="65" bgcolor="#111111">
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/android-os.png" width="38" alt="Android"/>
+      </td>
+      <td bgcolor="#111111">
+        <strong><font color="#FFFFFF">Pocket Mouse for Android</font></strong><br/>
+        <sub><font color="#AAAAAA">Android APK · Version 0.5.1</font></sub>
+      </td>
+      <td align="center" bgcolor="#111111">
+        <a href="https://github.com/1nader1/PocketMouse/releases/download/v0.5.1/PocketMouse-Android-0.5.1.apk">
+          <strong><font color="#FFFFFF">DOWNLOAD</font></strong>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="65" bgcolor="#111111">
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/windows-10.png" width="38" alt="Windows"/>
+      </td>
+      <td bgcolor="#111111">
+        <strong><font color="#FFFFFF">Pocket Mouse for Windows</font></strong><br/>
+        <sub><font color="#AAAAAA">Windows Installer · Version 0.5.1</font></sub>
+      </td>
+      <td align="center" bgcolor="#111111">
+        <a  href="https://github.com/1nader1/PocketMouse/releases/download/v0.5.1/PocketMouse-Setup.exe">
+          <strong><font color="#FFFFFF">DOWNLOAD</font></strong>
+        </a>
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+
 
 ## Quick start
 
